@@ -1,0 +1,204 @@
+{
+ "title": "Hong Kong Neon Culture Repository",
+ "subtitle": "Tangible and intangible heritage of neon signage in Hong Kong",
+ "updated": "2026-11-26",
+ "entries": [
+  {
+   "slug": "lai-ho",
+   "ref": "NT-33",
+   "name_zh": "愛美斯麗豪賓館",
+   "name_en": "Amy's Regal Motel",
+   "sign_text": "愛美斯 / 麗豪 / 賓館 / MOTEL",
+   "type": "Guesthouse 賓館",
+   "district": "Tsuen Wan 荃灣",
+   "address_zh": "新界荃灣荃灣街市街31號1字樓",
+   "address_en": "1/F, 31 Tsuen Wan Market Street, Tsuen Wan, N.T.",
+   "status": "Existing 現存",
+   "lat": 22.3717657,
+   "lng": 114.1171567,
+   "capture": {
+    "date": "2026-07-01",
+    "time": "22:14–22:22 HKT",
+    "photos": 113
+   },
+   "processing": {
+    "state": "scan"
+   },
+   "notes": "Double-sided vertical sign mounted beside scaffolding at time of capture. Working folder name 'Lai Ho' (麗豪).",
+   "sources": [
+    "Name and address: IRD list of hotels and guesthouses (licensed premises Flats B & E, 1/F)",
+    "Identity confirmed: drone GPS within 5 m of project sheet NT-33"
+   ],
+   "scan": {
+    "file": "scans/lai-ho.compressed.ply",
+    "frame": "colmap",
+    "focus": [
+     0.2403,
+     -2.9628,
+     0.0293
+    ],
+    "focus_radius": 2.9749,
+    "view": [
+     90,
+     8,
+     2.6
+    ]
+   },
+   "photo": "scans/photos/lai-ho.jpg",
+   "sheet_ref": "New Territories No. 33"
+  },
+  {
+   "slug": "wing-wo",
+   "ref": "NT-41",
+   "name_zh": "永和海鮮酒家",
+   "name_en": "Wing Wo Seafood Restaurant",
+   "sign_text": "永和海鮮酒家 (vertical)",
+   "type": "Seafood restaurant 海鮮酒家",
+   "district": "Sai Kung 西貢",
+   "address_zh": "西貢普通道14號A地下",
+   "address_en": "G/F, 14A Po Tung Road, Sai Kung (translated, verify)",
+   "status": "Existing 現存",
+   "lat": 22.3809629,
+   "lng": 114.2709587,
+   "capture": {
+    "date": "2026-09-06",
+    "time": "19:49–19:56 HKT",
+    "photos": 87
+   },
+   "processing": {
+    "state": "scan"
+   },
+   "notes": "",
+   "sources": [
+    "English name: OpenRice listing 'Wing Wo Seafood Restaurant'",
+    "Chinese address: OpenRice",
+    "Identity confirmed: drone GPS within 25 m of project sheet NT-41"
+   ],
+   "scan": {
+    "file": "scans/wing-wo.compressed.ply",
+    "frame": "zup",
+    "focus": [
+     0.0014,
+     0.089,
+     -0.1763
+    ],
+    "focus_radius": 0.6434,
+    "view": [
+     0,
+     8,
+     2.0
+    ],
+    "lift": 0.1
+   },
+   "photo": "scans/photos/wing-wo.jpg",
+   "sheet_ref": "New Territories No. 41"
+  },
+  {
+   "slug": "chuen-kee-hoi-pong",
+   "ref": "NT-39",
+   "name_zh": "全記海鮮酒家",
+   "name_en": "Chuen Kee Seafood Restaurant",
+   "sign_text": "全記海鮮酒家 / CHUEN KEE SEAFOOD RESTAURANT, with fish and wave motif",
+   "type": "Seafood restaurant 海鮮酒家",
+   "district": "Sai Kung 西貢",
+   "address_zh": "西貢海傍街53號 (inferred, verify)",
+   "address_en": "53 Hoi Pong Street, Sai Kung (inferred, verify)",
+   "status": "Existing 現存",
+   "lat": 22.3807777,
+   "lng": 114.2730982,
+   "capture": {
+    "date": "2026-09-06",
+    "time": "19:18–19:31 HKT",
+    "photos": 130
+   },
+   "processing": {
+    "state": "scan"
+   },
+   "notes": "Quayside branch of Chuen Kee. Address inferred: the Michelin Guide lists Chuen Kee's quayside branch at 53 Hoi Pong Street, and the other branch is on Man Nin Street.",
+   "sources": [
+    "Sign text: capture photo DJI_20260906192446_0251",
+    "Identity confirmed: drone GPS within 5 m of project sheet NT-39"
+   ],
+   "photo": "scans/photos/chuen-kee-hoi-pong.jpg",
+   "sheet_ref": "New Territories No. 39",
+   "scan": {
+    "file": "scans/chuen-kee-hoi-pong.compressed.ply",
+    "frame": "zup",
+    "focus": [
+     0.3446,
+     0.0299,
+     -0.2185
+    ],
+    "focus_radius": 1.6349,
+    "view": [
+     180,
+     10,
+     0.8
+    ]
+   }
+  },
+  {
+   "slug": "chuen-kee-man-nin",
+   "ref": "NT-38",
+   "name_zh": "全記海鮮菜館",
+   "name_en": "Chuen Kee Seafood Restaurant",
+   "sign_text": "全記海鮮菜館 / CHUEN KEE SEAFOOD RESTAURANT",
+   "type": "Seafood restaurant 海鮮菜館",
+   "district": "Sai Kung 西貢",
+   "address_zh": "西貢萬年街87–93號 (translated, verify)",
+   "address_en": "87–93 Man Nin Street, Sai Kung, N.T.",
+   "status": "Existing 現存",
+   "lat": 22.3800513,
+   "lng": 114.2722736,
+   "capture": {
+    "date": "2026-09-06",
+    "time": "19:38–19:43 HKT",
+    "photos": 64
+   },
+   "processing": {
+    "state": "scan"
+   },
+   "notes": "Capture and processing folders are named '金記海鮮菜館'; the sign and drone GPS show this is 全記海鮮菜館.",
+   "sources": [
+    "English address: Hong Kong Tourism Board (Discover Hong Kong)",
+    "Sign text: capture photo DJI_20260906194125_0348",
+    "Identity confirmed: drone GPS within 30 m of project sheet NT-38"
+   ],
+   "photo": "scans/photos/chuen-kee-man-nin.jpg",
+   "sheet_ref": "New Territories No. 38",
+   "scan": {
+    "file": "scans/chuen-kee-man-nin.compressed.ply",
+    "frame": "zup",
+    "focus": [
+     -0.1601,
+     0.4537,
+     -0.3418
+    ],
+    "focus_radius": 1.642,
+    "view": [
+     0,
+     10,
+     1.0
+    ]
+   }
+  }
+ ],
+ "title_zh": "香港霓虹文化資料庫",
+ "project": {
+  "funding": "Research Grants Council, General Research Fund (GRF)",
+  "project_no": "12604325",
+  "investigators": [
+   {
+    "name": "Kachi Chan",
+    "role": "Principal Investigator"
+   },
+   {
+    "name": "Tom O'Dea",
+    "role": "Co-Investigator"
+   }
+  ],
+  "institution": "Academy of Visual Arts, Hong Kong Baptist University",
+  "period": "January 2026 – December 2027"
+ },
+ "auto_advance_seconds": 60
+}
